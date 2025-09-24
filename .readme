@@ -1,0 +1,6 @@
+1. instalar o python na máquina
+    bs: não esqueça de flegar a opção add to .PATH!!!!
+2. instalar as bibliotecas
+    2.1 pip install -1 langchain lanchain-community langchain-groq
+    2.2 pip install streamlit
+    2.3 pip install python-dotenv (armazenamento das chaves)
